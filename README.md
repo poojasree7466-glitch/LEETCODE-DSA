@@ -25,6 +25,7 @@
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,8 +124,14 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
+## Sliding Window
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
