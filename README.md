@@ -24,6 +24,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0832-flipping-an-image) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -136,18 +137,21 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0704-binary-search) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Linked List
@@ -156,4 +160,16 @@
 | [0141-linked-list-cycle](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0876-middle-of-the-linked-list) |
+## Queue
+|  |
+| ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 <!---LeetCode Topics End-->
