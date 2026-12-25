@@ -6,6 +6,7 @@
 | ------- |
 | [0202-happy-number](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0202-happy-number) |
 | [0633-sum-of-square-numbers](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0633-sum-of-square-numbers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [2235-add-two-integers](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -26,6 +27,7 @@
 | [0905-sort-array-by-parity](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -100,6 +102,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -137,10 +140,12 @@
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Linked List
 |  |
 | ------- |
