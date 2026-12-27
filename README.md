@@ -176,4 +176,8 @@
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
