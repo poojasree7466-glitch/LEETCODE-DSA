@@ -25,6 +25,7 @@
 | [0704-binary-search](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0832-flipping-an-image](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0832-flipping-an-image) |
+| [0860-lemonade-change](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0860-lemonade-change) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0905-sort-array-by-parity) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0680-valid-palindrome-ii) |
+| [0860-lemonade-change](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
 ## Sorting
 |  |
