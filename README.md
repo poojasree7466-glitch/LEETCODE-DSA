@@ -32,6 +32,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
+| [1833-maximum-ice-cream-bars](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1833-maximum-ice-cream-bars) |
 ## Two Pointers
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 | [0680-valid-palindrome-ii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
+| [1833-maximum-ice-cream-bars](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1833-maximum-ice-cream-bars) |
 ## Sorting
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [0881-boats-to-save-people](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1833-maximum-ice-cream-bars](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1833-maximum-ice-cream-bars) |
 ## Timsort
 |  |
 | ------- |
@@ -184,4 +187,8 @@
 | [0175-combine-two-tables](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0182-duplicate-emails) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
