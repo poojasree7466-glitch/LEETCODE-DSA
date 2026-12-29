@@ -33,6 +33,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1833-maximum-ice-cream-bars](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1833-maximum-ice-cream-bars) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Two Pointers
 |  |
 | ------- |
@@ -129,6 +130,7 @@
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0832-flipping-an-image) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -177,6 +179,7 @@
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Monotonic Queue
 |  |
 | ------- |
