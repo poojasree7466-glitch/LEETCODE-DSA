@@ -192,6 +192,7 @@
 | [0182-duplicate-emails](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0183-customers-who-never-order) |
 | [0577-employee-bonus](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0577-employee-bonus) |
+| [1068-product-sales-analysis-i](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1068-product-sales-analysis-i) |
 ## Counting Sort
 |  |
 | ------- |
