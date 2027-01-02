@@ -194,6 +194,7 @@
 | [0577-employee-bonus](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/0577-employee-bonus) |
 | [1068-product-sales-analysis-i](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1075-project-employees-i) |
+| [1280-students-and-examinations](https://github.com/poojasree7466-glitch/LEETCODE-DSA/tree/master/1280-students-and-examinations) |
 ## Counting Sort
 |  |
 | ------- |
